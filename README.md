@@ -36,7 +36,7 @@ Por lá, construímos uma plataforma para criar e operar agentes de IA em produ�
 **Integrações**<br>
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
-### Troca uma ideia
+### Onde me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fputzeys-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/putzeys)
 [![Email](https://img.shields.io/badge/Email-guilherme%40prototipeai.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilherme@prototipeai.com)
